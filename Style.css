@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #eee;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #222;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid crimson;
+}
+h1 {
+    margin: 0;
+    color: crimson;
+}
+.object {
+    border: 1px solid crimson;
+    padding: 15px;
+    margin: 20px;
+    background-color: #1a1a1a;
+}
+.object h2 {
+    color: #ff5555;
+}
+.object p {
+    line-height: 1.5;
+}
